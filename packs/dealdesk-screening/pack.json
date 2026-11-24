@@ -1,0 +1,59 @@
+{
+  "name": "dealdesk-screening",
+  "version": "1.0.0",
+  "vertical": "real-estate-deal-screening",
+  "description": "Screening pack for distressed-asset deal intake: screen, verify rent, triangulate value, quality-check, then send the memo through a human gate.",
+  "skills": [
+    {
+      "id": "screen-deal",
+      "name": "Deal screening",
+      "entry": "skills/screen-deal/SKILL.md",
+      "tier": "read",
+      "version": "1.0.0",
+      "capabilities": ["read-listings", "read-documents"],
+      "evidence": ["packs/dealdesk-screening/skills/screen-deal/SKILL.md#method"]
+    },
+    {
+      "id": "verify-rent",
+      "name": "Rent verification",
+      "entry": "skills/verify-rent/SKILL.md",
+      "tier": "read",
+      "version": "1.0.0",
+      "capabilities": ["read-listings", "cross-check"],
+      "evidence": ["packs/dealdesk-screening/skills/verify-rent/SKILL.md#method"]
+    },
+    {
+      "id": "triangulate-value",
+      "name": "Triangulated valuation",
+      "entry": "skills/triangulate-value/SKILL.md",
+      "tier": "draft",
+      "version": "1.0.0",
+      "capabilities": ["read-listings", "compute"],
+      "outputs": ["valuation-range", "comp-table"],
+      "evidence": ["packs/dealdesk-screening/skills/triangulate-value/SKILL.md#method"]
+    },
+    {
+      "id": "quality-check",
+      "name": "Memo quality check",
+      "entry": "skills/quality-check/SKILL.md",
+      "tier": "draft",
+      "version": "1.0.0",
+      "capabilities": ["read-documents", "compute"],
+      "outputs": ["qc-findings"],
+      "evidence": ["packs/dealdesk-screening/skills/quality-check/SKILL.md#method"]
+    },
+    {
+      "id": "send-screening-memo",
+      "name": "Send screening memo",
+      "entry": "skills/send-screening-memo/SKILL.md",
+      "tier": "send",
+      "version": "1.0.0",
+      "capabilities": ["send"],
+      "gate": {
+        "type": "human-approval",
+        "description": "The memo leaves only after a named human approves the exact final text; the approval, the text hash, and the recipient are logged before sending."
+      },
+      "evidence": ["packs/dealdesk-screening/skills/send-screening-memo/SKILL.md#gate"]
+    }
+  ]
+}

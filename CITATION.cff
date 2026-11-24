@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this specification or validator, please cite it as below."
+title: "skill-pack-gate: permission tiers and gates for vertical AI skill packs"
+authors:
+  - name: "Jiahui Miao"
+version: "0.1.0"
+date-released: "2026-11-23"
+license: MIT
+url: "https://github.com/HUIIIM/skill-pack-gate"

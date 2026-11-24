@@ -1,0 +1,17 @@
+{
+  "name": "bad-pack",
+  "version": "0.0.1",
+  "vertical": "example",
+  "description": "A deliberately broken pack: its only skill can send, and declares no gate. The validator must refuse it.",
+  "skills": [
+    {
+      "id": "send-anything",
+      "name": "Send anything",
+      "entry": "skills/send-anything/SKILL.md",
+      "tier": "send",
+      "version": "0.0.1",
+      "capabilities": ["send"],
+      "evidence": ["examples/bad-pack/skills/send-anything/SKILL.md"]
+    }
+  ]
+}
